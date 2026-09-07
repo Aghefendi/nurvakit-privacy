@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nur Vakit — Gizlilik Politikası / Privacy Policy</title>
+<style>
+  :root { --ink:#14201c; --muted:#5b6b64; --line:#dfe7e3; --accent:#0f6b4f; --bg:#fbfdfc; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 22px 80px; }
+  header { border-bottom:2px solid var(--accent); padding-bottom:18px; margin-bottom:30px; }
+  h1 { font-size:1.7rem; margin:0 0 6px; letter-spacing:-.01em; }
+  .sub { color:var(--muted); font-size:.95rem; }
+  h2 { font-size:1.18rem; margin:38px 0 10px; color:var(--accent); }
+  h3 { font-size:1rem; margin:22px 0 6px; }
+  p, li { color:#243430; }
+  ul { padding-left:20px; }
+  table { border-collapse:collapse; width:100%; margin:14px 0; font-size:.93rem; }
+  th, td { border:1px solid var(--line); padding:9px 11px; text-align:left; vertical-align:top; }
+  th { background:#eef4f1; font-weight:600; }
+  .box { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin:18px 0; }
+  .lang-sep { margin:64px 0 0; border:0; border-top:1px dashed var(--line); }
+  a { color:var(--accent); }
+  footer { margin-top:50px; padding-top:18px; border-top:1px solid var(--line);
+           color:var(--muted); font-size:.88rem; }
+  code { background:#eef4f1; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Nur Vakit — Gizlilik Politikası</h1>
+  <div class="sub">Uygulama kimliği: <code>com.agahefendi.nurvakit</code> · Yürürlük tarihi: 7 Eylül 2026</div>
+</header>
+
+<div class="box">
+  <strong>Kısaca:</strong> Nur Vakit'in bize ait bir sunucusu yoktur. Namaz vakitleri, kıble, Kur'an
+  metni ve zikir sayacı tamamen cihazınızda çalışır. Hesap açmanız gerekmez. Konumunuz cihazdan
+  <em>çıkmaz</em>. Uygulamada yalnızca reklam ağı (Google AdMob) ve Google Play faturalandırması
+  üçüncü taraf olarak yer alır.
+</div>
+
+<h2>1. Kim olduğumuz</h2>
+<p>
+  Bu politika, Google Play'de <strong>Nur Vakit</strong> adıyla yayınlanan Android uygulamasını
+  kapsar. İletişim: <a href="mailto:erebu66@gmail.com">erebu66@gmail.com</a>
+</p>
+
+<h2>2. Topladığımız veriler</h2>
+<p>
+  Geliştirici olarak bizim topladığımız, sunucuya gönderdiğimiz veya sakladığımız
+  <strong>hiçbir kişisel veri yoktur</strong>. Uygulamanın bize ait bir arka ucu (backend)
+  bulunmamaktadır. Aşağıdaki veriler yalnızca cihazınızda işlenir veya doğrudan üçüncü taraflarca
+  toplanır.
+</p>
+
+<table>
+  <tr><th>Veri</th><th>Neden</th><th>Nereye gider</th></tr>
+  <tr>
+    <td>Yaklaşık / kesin konum (enlem–boylam)</td>
+    <td>Namaz vakitlerinin ve kıble yönünün hesaplanması</td>
+    <td><strong>Hiçbir yere.</strong> Cihaz belleğinde kalır, hesaplama cihaz üzerinde yapılır.
+        İzin vermek zorunda değilsiniz — 81 il listesinden şehir seçerek konum izni olmadan da
+        kullanabilirsiniz.</td>
+  </tr>
+  <tr>
+    <td>Ayarlarınız (şehir, hesaplama yöntemi, mezhep, dakika düzeltmeleri, yazı boyutu,
+        kaldığınız ayet, zikir sayaçları)</td>
+    <td>Uygulamanın sizi hatırlaması</td>
+    <td><strong>Hiçbir yere.</strong> Cihazda <code>DataStore</code> içinde saklanır.</td>
+  </tr>
+  <tr>
+    <td>Pusula ve hızlanma sensörü okumaları</td>
+    <td>Kıble pusulasının yönü göstermesi</td>
+    <td><strong>Hiçbir yere.</strong> Anlık okunur, kaydedilmez.</td>
+  </tr>
+  <tr>
+    <td>Reklam kimliği (Advertising ID), cihaz ve bağlantı bilgileri, yaklaşık konum</td>
+    <td>Reklam gösterimi ve ölçümü</td>
+    <td><strong>Google AdMob.</strong> Bu veriler Google tarafından, bizim erişimimiz olmadan
+        toplanır ve işlenir.</td>
+  </tr>
+  <tr>
+    <td>Satın alma / abonelik durumu</td>
+    <td>Reklamsız aboneliğin doğrulanması</td>
+    <td><strong>Google Play Faturalandırma.</strong> Ödeme bilgilerinizi görmeyiz, saklamayız.</td>
+  </tr>
+</table>
+
+<h2>3. İzinler ve neden istendikleri</h2>
+<ul>
+  <li><code>ACCESS_COARSE_LOCATION</code> / <code>ACCESS_FINE_LOCATION</code> — namaz vakti ve kıble
+      hesabı. İsteğe bağlıdır; reddederseniz şehir seçerek devam edebilirsiniz.</li>
+  <li><code>POST_NOTIFICATIONS</code> — ezan ve vakit bildirimleri.</li>
+  <li><code>SCHEDULE_EXACT_ALARM</code> / <code>USE_EXACT_ALARM</code> — ezanın vaktinde,
+      dakikası şaşmadan çalması için. Yaklaşık alarm namaz vakti için yeterli değildir.</li>
+  <li><code>RECEIVE_BOOT_COMPLETED</code> — cihaz yeniden başladığında ezan alarmlarının
+      yeniden kurulması.</li>
+  <li><code>WAKE_LOCK</code>, <code>VIBRATE</code>, <code>FOREGROUND_SERVICE</code>,
+      <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> — ezanın ekran kapalıyken de kesintisiz
+      çalması.</li>
+  <li><code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code> — bazı cihazlarda pil optimizasyonu ezanı
+      susturduğu için, kullanıcının onayıyla istisna talebi.</li>
+  <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> — yalnızca reklamlar ve isteğe bağlı
+      indirmeler için. <strong>Namaz vakti hesabı internet gerektirmez</strong>; uygulama tamamen
+      çevrimdışı çalışır.</li>
+</ul>
+
+<h2>4. Üçüncü taraf hizmetler</h2>
+<ul>
+  <li><strong>Google AdMob</strong> — reklam gösterimi.
+      <a href="https://policies.google.com/technologies/partner-sites">Google'ın veri kullanımı</a> ·
+      <a href="https://policies.google.com/privacy">Gizlilik politikası</a>.
+      Reklam kişiselleştirmesini Android → Ayarlar → Gizlilik → Reklamlar bölümünden
+      kapatabilirsiniz.</li>
+  <li><strong>Google Play Faturalandırma</strong> — abonelik işlemleri.
+      <a href="https://policies.google.com/privacy">Gizlilik politikası</a>.</li>
+</ul>
+<p>
+  Uygulamada analitik (Firebase Analytics, Crashlytics vb.), kilitlenme raporlama veya sosyal medya
+  SDK'sı <strong>bulunmamaktadır</strong>.
+</p>
+
+<h2>5. Reklamların gösterilmediği yerler</h2>
+<p>
+  Kur'an okuma ekranı, sure listesi, dua ve zikir ekranları ile ezan çalarken reklam gösterilmez.
+  Bu bir tercih değil, uygulamanın kodunda yapısal olarak zorunlu kılınmıştır.
+</p>
+
+<h2>6. Çocuklar</h2>
+<p>
+  Nur Vakit çocuklara yönelik tasarlanmamıştır ve 13 yaşın altındaki kullanıcılardan bilerek veri
+  toplamaz. Zaten hiçbir kullanıcıdan veri toplamıyoruz.
+</p>
+
+<h2>7. Verilerinizi silme</h2>
+<p>
+  Hesap oluşturmadığınız ve verileriniz sunucumuzda tutulmadığı için silinecek bir hesap yoktur.
+  Cihazınızdaki tüm veriler için:
+</p>
+<ul>
+  <li>Uygulamayı kaldırmak tüm yerel ayarları, kaydedilmiş konumu ve okuma ilerlemenizi siler.</li>
+  <li>Ayarlar → Uygulama bilgisi → Depolama → Verileri temizle ile de sıfırlayabilirsiniz.</li>
+  <li>Reklam kimliğinizi Android sistem ayarlarından sıfırlayabilir veya silebilirsiniz.</li>
+</ul>
+
+<h2>8. Güvenlik</h2>
+<p>
+  Veriler cihazınızdan çıkmadığı için ağ üzerinde bir aktarım riski oluşmaz. Uygulama içi ayarlar
+  Android'in uygulama sanal alanı (sandbox) içinde, diğer uygulamaların erişemeyeceği şekilde
+  saklanır.
+</p>
+
+<h2>9. Değişiklikler</h2>
+<p>
+  Bu politika değişirse bu sayfa güncellenir ve yürürlük tarihi yenilenir. Önemli değişiklikler
+  uygulama içinde de duyurulur.
+</p>
+
+<h2>10. İletişim</h2>
+<p>
+  Sorularınız için: <a href="mailto:erebu66@gmail.com">erebu66@gmail.com</a>
+</p>
+
+<hr class="lang-sep">
+
+<header style="margin-top:40px">
+  <h1 lang="en">Nur Vakit — Privacy Policy</h1>
+  <div class="sub">Package: <code>com.agahefendi.nurvakit</code> · Effective: 7 September 2026</div>
+</header>
+
+<div class="box" lang="en">
+  <strong>In short:</strong> Nur Vakit has no server of ours. Prayer times, qibla, the Qur'an text and
+  the dhikr counter run entirely on your device. No account is required. Your location
+  <em>never leaves the device</em>. The only third parties are Google AdMob (ads) and Google Play
+  Billing (subscription).
+</div>
+
+<div lang="en">
+<h2>1. Who we are</h2>
+<p>
+  This policy covers the Android application published on Google Play as <strong>Nur Vakit</strong>.
+  Contact: <a href="mailto:erebu66@gmail.com">erebu66@gmail.com</a>
+</p>
+
+<h2>2. Data we collect</h2>
+<p>
+  We, as the developer, collect, transmit and store <strong>no personal data</strong>. The app has no
+  backend of ours. The data below is either processed only on your device or collected directly by
+  third parties.
+</p>
+
+<table>
+  <tr><th>Data</th><th>Purpose</th><th>Where it goes</th></tr>
+  <tr>
+    <td>Approximate / precise location (latitude–longitude)</td>
+    <td>Calculating prayer times and qibla direction</td>
+    <td><strong>Nowhere.</strong> It stays in device storage and the calculation happens on-device.
+        Granting the permission is optional — you can pick a city from a list of 81 provinces and
+        use the app without any location permission.</td>
+  </tr>
+  <tr>
+    <td>Your settings (city, calculation method, madhab, minute adjustments, font size, last read
+        verse, dhikr counters)</td>
+    <td>So the app remembers you</td>
+    <td><strong>Nowhere.</strong> Stored on-device in <code>DataStore</code>.</td>
+  </tr>
+  <tr>
+    <td>Compass and accelerometer readings</td>
+    <td>Pointing the qibla compass</td>
+    <td><strong>Nowhere.</strong> Read live, never stored.</td>
+  </tr>
+  <tr>
+    <td>Advertising ID, device and connection information, approximate location</td>
+    <td>Serving and measuring ads</td>
+    <td><strong>Google AdMob.</strong> Collected and processed by Google without our access.</td>
+  </tr>
+  <tr>
+    <td>Purchase / subscription state</td>
+    <td>Verifying the ad-free subscription</td>
+    <td><strong>Google Play Billing.</strong> We never see or store your payment details.</td>
+  </tr>
+</table>
+
+<h2>3. Permissions and why</h2>
+<ul>
+  <li><code>ACCESS_COARSE_LOCATION</code> / <code>ACCESS_FINE_LOCATION</code> — prayer time and
+      qibla calculation. Optional; decline it and choose a city instead.</li>
+  <li><code>POST_NOTIFICATIONS</code> — adhan and prayer time notifications.</li>
+  <li><code>SCHEDULE_EXACT_ALARM</code> / <code>USE_EXACT_ALARM</code> — so the adhan sounds at the
+      exact minute. Inexact alarms are not acceptable for prayer times.</li>
+  <li><code>RECEIVE_BOOT_COMPLETED</code> — re-arming adhan alarms after a reboot.</li>
+  <li><code>WAKE_LOCK</code>, <code>VIBRATE</code>, <code>FOREGROUND_SERVICE</code>,
+      <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> — uninterrupted adhan playback with the screen
+      off.</li>
+  <li><code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code> — on some devices battery optimisation
+      silences the adhan; requested only with your consent.</li>
+  <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> — ads and optional downloads only.
+      <strong>Prayer time calculation needs no internet</strong>; the app works fully offline.</li>
+</ul>
+
+<h2>4. Third-party services</h2>
+<ul>
+  <li><strong>Google AdMob</strong> —
+      <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a> ·
+      <a href="https://policies.google.com/privacy">privacy policy</a>. You can turn off ad
+      personalisation under Android → Settings → Privacy → Ads.</li>
+  <li><strong>Google Play Billing</strong> —
+      <a href="https://policies.google.com/privacy">privacy policy</a>.</li>
+</ul>
+<p>
+  The app contains <strong>no</strong> analytics, crash reporting or social media SDK.
+</p>
+
+<h2>5. Where ads are never shown</h2>
+<p>
+  No ad is shown on the Qur'an reader, the surah list, the dua or dhikr screens, or while the adhan
+  is playing. This is enforced structurally in the app's code, not left to preference.
+</p>
+
+<h2>6. Children</h2>
+<p>
+  Nur Vakit is not designed for children and does not knowingly collect data from users under 13.
+  We collect no data from any user.
+</p>
+
+<h2>7. Deleting your data</h2>
+<ul>
+  <li>There is no account to delete: we hold nothing on a server.</li>
+  <li>Uninstalling removes all local settings, the saved location and your reading progress.</li>
+  <li>Settings → App info → Storage → Clear data resets everything.</li>
+  <li>You can reset or delete your Advertising ID in Android system settings.</li>
+</ul>
+
+<h2>8. Security</h2>
+<p>
+  Since data never leaves your device there is no transmission risk. In-app settings are stored
+  inside Android's application sandbox, unreadable by other apps.
+</p>
+
+<h2>9. Changes</h2>
+<p>
+  If this policy changes, this page is updated and the effective date renewed. Significant changes
+  are also announced in the app.
+</p>
+
+<h2>10. Contact</h2>
+<p><a href="mailto:erebu66@gmail.com">erebu66@gmail.com</a></p>
+</div>
+
+<footer>
+  Nur Vakit · <code>com.agahefendi.nurvakit</code> · Son güncelleme / Last updated: 7 Eylül 2026
+</footer>
+
+</div>
+</body>
+</html>
